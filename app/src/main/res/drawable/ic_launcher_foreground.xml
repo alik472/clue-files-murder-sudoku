@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- ivory case grid -->
+    <path android:fillColor="#FBF7EE" android:pathData="M30,30h40v40h-40z" />
+    <path android:strokeColor="#1E1B18" android:strokeWidth="1.6" android:fillColor="#00000000"
+        android:pathData="M30,30h40v40h-40z" />
+    <path android:strokeColor="#C9BBA0" android:strokeWidth="1"
+        android:pathData="M40,30v40M50,30v40M60,30v40M30,40h40M30,50h40M30,60h40" />
+    <!-- room walls -->
+    <path android:strokeColor="#1E1B18" android:strokeWidth="2"
+        android:pathData="M50,30v20h-20M60,50v20M50,50h20" />
+    <!-- tinted rooms -->
+    <path android:fillColor="#F2E1E1" android:pathData="M30.8,50.8h19.2v18.4h-19.2z" />
+    <path android:fillColor="#E2ECE4" android:pathData="M50.8,30.8h18.4v19.2h-18.4z" />
+    <path android:strokeColor="#C9BBA0" android:strokeWidth="1"
+        android:pathData="M40,50.8v18.4M30.8,60h19.2M60,30.8v19.2M50.8,40h18.4" />
+    <!-- crimson wax seal (scalloped) -->
+    <path android:fillColor="#B4282E"
+        android:pathData="M40,52 l3,2.4 3.6,-1 1.2,3.5 3.5,1.2 -1,3.6 2.4,3 -2.4,3 1,3.6 -3.5,1.2 -1.2,3.5 -3.6,-1 -3,2.4 -3,-2.4 -3.6,1 -1.2,-3.5 -3.5,-1.2 1,-3.6 -2.4,-3 2.4,-3 -1,-3.6 3.5,-1.2 1.2,-3.5 3.6,1z" />
+    <path android:fillColor="#00000000" android:strokeColor="#E46A6E" android:strokeWidth="1.2"
+        android:pathData="M40,57.5a7.5,7.5 0,1 1,0 15a7.5,7.5 0,1 1,0 -15z" />
+    <path android:fillColor="#FBF7EE"
+        android:pathData="M37,61h6v1.6h-2.2v6.4h-1.6v-6.4h-2.2z" />
+    <!-- brass magnifying glass -->
+    <path android:fillColor="#33FBF7EE" android:strokeColor="#C28725" android:strokeWidth="4"
+        android:pathData="M62,34a10,10 0,1 1,0 20a10,10 0,1 1,0 -20z" />
+    <path android:strokeColor="#C28725" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M69.5,51.5L78,60" />
+    <path android:strokeColor="#F5D488" android:strokeWidth="1.4" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M56,40.5a7,7 0,0 1,5 -3" />
+</vector>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Murder Sudoku: Clue Files</string>
+    <string name="app_short_name">Clue Files</string>
+
+    <!-- Home -->
+    <string name="home_title">Clue Files</string>
+    <string name="home_subtitle">Murder Sudoku</string>
+    <string name="daily_title">Daily Mystery</string>
+    <string name="daily_number">Daily #%1$d</string>
+    <string name="daily_play">Open today\'s file</string>
+    <string name="daily_continue">Continue today\'s file</string>
+    <string name="daily_solved">Solved today, see you tomorrow</string>
+    <string name="daily_streak">Streak %1$d</string>
+    <string name="daily_best">Best %1$d</string>
+    <string name="packs_title">Case Packs</string>
+    <string name="pack_progress">%1$d / %2$d closed</string>
+    <string name="pack_free">Free</string>
+    <string name="pack_owned">Unlocked</string>
+    <string name="pack_locked">Locked</string>
+    <string name="pack_unlock_price">Unlock · %1$s</string>
+    <string name="shop">Shop</string>
+    <string name="settings">Settings</string>
+    <string name="how_to_play">How to play</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_rookie">Rookie</string>
+    <string name="difficulty_detective">Detective</string>
+    <string name="difficulty_inspector">Inspector</string>
+    <string name="grid_size">%1$d×%1$d</string>
+    <string name="case_number">Case %1$02d</string>
+    <string name="case_locked_toast">Close earlier cases in this pack to open this file.</string>
+    <string name="case_closed_short">Closed</string>
+    <string name="case_in_progress">In progress</string>
+    <string name="pack_locked_body">This pack is sealed. Unlock it in the shop, or get All Access for every pack and no ads.</string>
+    <string name="open_shop">Open shop</string>
+
+    <!-- Game -->
+    <string name="victim_found">%1$s was found dead in the %2$s.</string>
+    <string name="find_killer">Place every suspect: one per row, column and room. Whoever shares the victim\'s room is the killer.</string>
+    <string name="hint">Hint</string>
+    <string name="tool_eliminate">Mark ×</string>
+    <string name="tool_notes">Notes</string>
+    <string name="undo">Undo</string>
+    <string name="restart">Restart</string>
+    <string name="clues_title">Evidence</string>
+    <string name="clue_tap_help">Tap a clue to cross it off.</string>
+    <string name="pick_suspect_first">Pick a suspect from the tray first.</string>
+    <string name="victim_cell_blocked">That\'s where the body lies.</string>
+    <string name="label_victim">Victim</string>
+    <string name="label_killer">Killer</string>
+    <string name="placed_count">%1$d / %2$d placed</string>
+    <string name="mistake_row">Two suspects share a row. Look again.</string>
+    <string name="mistake_col">Two suspects share a column. Look again.</string>
+    <string name="mistake_room">Two suspects share a room. Look again.</string>
+    <string name="mistake_victim">Nobody can stand on the body.</string>
+    <string name="mistake_clue">Something contradicts clue %1$s.</string>
+    <string name="restart_title">Restart this case?</string>
+    <string name="restart_body">Your placements, marks and notes for this case will be cleared.</string>
+    <string name="loading_case">Opening the case file…</string>
+
+    <!-- Victory -->
+    <string name="case_closed">CASE CLOSED</string>
+    <string name="victory_killer">%1$s did it, in the %2$s.</string>
+    <string name="victory_time">Time</string>
+    <string name="victory_hints">Hints</string>
+    <string name="victory_streak">Streak</string>
+    <string name="share">Share</string>
+    <string name="next_case">Next case</string>
+    <string name="back_to_files">Back to files</string>
+    <string name="share_daily">Clue Files Daily #%1$d (%2$dx%2$d)\nSolved in %3$s · %4$d hints · Streak: %5$d</string>
+    <string name="share_case">I closed %1$s, Case %2$02d in %3$s. Murder Sudoku: Clue Files</string>
+    <string name="share_chooser">Share result</string>
+
+    <!-- Hints -->
+    <string name="hint_title">Need a lead?</string>
+    <string name="hint_body">A hint fixes a misplaced suspect, or places one suspect where they belong.</string>
+    <string name="hint_use">Use a hint (%1$d left)</string>
+    <string name="hint_none">You\'re out of hints.</string>
+    <string name="hint_watch_ad">Watch short ad for +1 free hint</string>
+    <string name="hint_buy">Buy 25 hints · %1$s</string>
+    <string name="hint_ad_unavailable">No ad is ready right now. Try again in a moment.</string>
+    <string name="hint_reward">+1 hint added.</string>
+    <string name="hint_fix">%1$s was in the wrong spot and has been removed.</string>
+    <string name="hint_place">%1$s has been placed.</string>
+    <string name="hints_count">%1$d hints</string>
+
+    <!-- Shop -->
+    <string name="shop_title">Evidence Locker</string>
+    <string name="shop_subtitle">One-time purchases. No subscriptions.</string>
+    <string name="product_all_access">All Access</string>
+    <string name="product_all_access_desc">Every case pack, now and forever, plus no ads.</string>
+    <string name="product_remove_ads">Remove Ads</string>
+    <string name="product_remove_ads_desc">No banners or interstitials. Rewarded hints stay optional.</string>
+    <string name="product_hints">25 Hints</string>
+    <string name="product_hints_desc">A stack of leads for the toughest Inspector files.</string>
+    <string name="product_pack_desc">25 new cases with a new cast and rooms.</string>
+    <string name="buy">Buy</string>
+    <string name="owned">Owned</string>
+    <string name="restore_purchases">Restore purchases</string>
+    <string name="restore_done">Purchases restored.</string>
+    <string name="restore_none">No previous purchases found.</string>
+    <string name="billing_unavailable">Purchases open once the game is live on Google Play. Thanks for your patience!</string>
+    <string name="purchase_success">Thank you! Your purchase is active.</string>
+    <string name="purchase_failed">Purchase failed: %1$s</string>
+    <string name="price_unknown">Buy</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="setting_auto_eliminate">Auto-mark ×</string>
+    <string name="setting_auto_eliminate_desc">Placing a suspect marks × on the rest of their row, column and room.</string>
+    <string name="setting_haptics">Haptics</string>
+    <string name="setting_haptics_desc">A subtle click when you place a suspect.</string>
+    <string name="setting_timer">Show timer</string>
+    <string name="setting_timer_desc">Display the case clock while you play.</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="version_label">Version %1$s</string>
+    <string name="contact">Contact: info@solosoft.az</string>
+
+    <!-- How to play -->
+    <string name="htp_1">Every case has one victim and one suspect per row, column and room.</string>
+    <string name="htp_2">Pick a suspect in the tray, then tap a square to place them. Tap again to remove.</string>
+    <string name="htp_3">Long-press a square, or use Mark ×, to rule it out. Notes lets you pencil in maybe-suspects.</string>
+    <string name="htp_4">Read the evidence. Each case has exactly one solution, and you never need to guess.</string>
+    <string name="htp_5">The suspect who shares the victim\'s room is the killer. Place everyone to close the case.</string>
+    <string name="htp_got_it">Got it, detective</string>
+
+    <!-- Clue templates -->
+    <string name="clue_in_room">%1$s was in the %2$s.</string>
+    <string name="clue_not_in_room">%1$s was not in the %2$s.</string>
+    <string name="clue_in_row">%1$s was in row %2$d.</string>
+    <string name="clue_in_col">%1$s was in column %2$s.</string>
+    <string name="clue_corner">%1$s was in a corner of the map.</string>
+    <string name="clue_edge">%1$s was along the outer wall.</string>
+    <string name="clue_not_edge">%1$s was away from the outer walls.</string>
+    <string name="clue_adj_victim">%1$s was right beside the body (directly next to it).</string>
+    <string name="clue_not_adj_victim">%1$s was not directly next to the body.</string>
+    <string name="clue_same_row_victim">%1$s was in the same row as the body.</string>
+    <string name="clue_same_col_victim">%1$s was in the same column as the body.</string>
+    <string name="clue_neighbor">%1$s and %2$s were diagonally touching.</string>
+    <string name="clue_not_adjacent">%1$s and %2$s were not touching, not even diagonally.</string>
+    <string name="clue_above">%1$s was in a row above %2$s.</string>
+    <string name="clue_left">%1$s was in a column left of %2$s.</string>
+    <string name="clue_row_distance">%1$s and %2$s were exactly %3$d rows apart.</string>
+
+    <!-- Packs -->
+    <string name="pack_ashford_name">Ashford Manor</string>
+    <string name="pack_ashford_tagline">A stormy weekend, a locked estate, a family with secrets.</string>
+    <string name="pack_express_name">Midnight Express</string>
+    <string name="pack_express_tagline">Murder at full steam across the snowbound pass.</string>
+    <string name="pack_harbor_name">Harbor Fog</string>
+    <string name="pack_harbor_tagline">Lanterns, smugglers and a body on the quay.</string>
+    <string name="pack_masquerade_name">Royal Masquerade</string>
+    <string name="pack_masquerade_tagline">Behind every mask, a motive.</string>
+    <string name="pack_lodge_name">Frostbite Lodge</string>
+    <string name="pack_lodge_tagline">Snowed in at the summit, and someone is lying.</string>
+
+    <!-- Rooms -->
+    <string name="room_ashford_0">Library</string>
+    <string name="room_ashford_1">Conservatory</string>
+    <string name="room_ashford_2">Ballroom</string>
+    <string name="room_ashford_3">Kitchen</string>
+    <string name="room_ashford_4">Study</string>
+    <string name="room_ashford_5">Wine Cellar</string>
+    <string name="room_express_0">Dining Car</string>
+    <string name="room_express_1">Sleeper Car</string>
+    <string name="room_express_2">Lounge Car</string>
+    <string name="room_express_3">Baggage Car</string>
+    <string name="room_express_4">Engine Room</string>
+    <string name="room_express_5">Observation Deck</string>
+    <string name="room_harbor_0">Lighthouse</string>
+    <string name="room_harbor_1">Fish Market</string>
+    <string name="room_harbor_2">Customs House</string>
+    <string name="room_harbor_3">Tavern</string>
+    <string name="room_harbor_4">Boathouse</string>
+    <string name="room_harbor_5">Warehouse</string>
+    <string name="room_masq_0">Grand Hall</string>
+    <string name="room_masq_1">Mirror Gallery</string>
+    <string name="room_masq_2">Throne Room</string>
+    <string name="room_masq_3">Rose Garden</string>
+    <string name="room_masq_4">Music Salon</string>
+    <string name="room_masq_5">Vault</string>
+    <string name="room_lodge_0">Great Room</string>
+    <string name="room_lodge_1">Sauna</string>
+    <string name="room_lodge_2">Ski Shed</string>
+    <string name="room_lodge_3">Kitchen</string>
+    <string name="room_lodge_4">Attic</string>
+    <string name="room_lodge_5">Boiler Room</string>
+</resources>
