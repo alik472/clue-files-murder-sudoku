@@ -21,8 +21,8 @@ data class Suspect(
     val colorArgb: Long,
     val emblem: Emblem,
 ) {
-    val initial: Char get() = name.first()
-    val shortName: String get() = name.substringBefore(' ')
+    val initial: Char get() = name.substringAfterLast(' ').first()
+    val shortName: String get() = if (name.length <= 12) name else name.substringAfterLast(' ')
 }
 
 /**

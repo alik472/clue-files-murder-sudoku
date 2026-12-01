@@ -2,11 +2,6 @@
 -keep class com.revenuecat.purchases.** { *; }
 -dontwarn com.revenuecat.purchases.**
 
-# Google Mobile Ads / Play services
--keep class com.google.android.gms.ads.** { *; }
--keep class com.google.android.gms.common.** { *; }
--dontwarn com.google.android.gms.**
-
 # Play In-App Review
 -keep class com.google.android.play.core.review.** { *; }
 -dontwarn com.google.android.play.core.**

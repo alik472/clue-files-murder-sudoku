@@ -36,7 +36,7 @@
     <string name="case_locked_toast">Close earlier cases in this pack to open this file.</string>
     <string name="case_closed_short">Closed</string>
     <string name="case_in_progress">In progress</string>
-    <string name="pack_locked_body">This pack is sealed. Unlock it in the shop, or get All Access for every pack and no ads.</string>
+    <string name="pack_locked_body">This pack is sealed. Unlock it in the shop, or get All Access for every pack forever.</string>
     <string name="open_shop">Open shop</string>
 
     <!-- Game -->
@@ -80,22 +80,18 @@
     <string name="hint_title">Need a lead?</string>
     <string name="hint_body">A hint fixes a misplaced suspect, or places one suspect where they belong.</string>
     <string name="hint_use">Use a hint (%1$d left)</string>
-    <string name="hint_none">You\'re out of hints.</string>
-    <string name="hint_watch_ad">Watch short ad for +1 free hint</string>
+    <string name="hint_none">You\'re out of hints. Earn +1 free hint every 3 solved cases, or pick up a bundle below.</string>
     <string name="hint_buy">Buy 25 hints · %1$s</string>
-    <string name="hint_ad_unavailable">No ad is ready right now. Try again in a moment.</string>
-    <string name="hint_reward">+1 hint added.</string>
+    <string name="hint_earned_solve">+1 free hint earned!</string>
     <string name="hint_fix">%1$s was in the wrong spot and has been removed.</string>
     <string name="hint_place">%1$s has been placed.</string>
     <string name="hints_count">%1$d hints</string>
 
     <!-- Shop -->
     <string name="shop_title">Evidence Locker</string>
-    <string name="shop_subtitle">One-time purchases. No subscriptions.</string>
+    <string name="shop_subtitle">100% ad-free · One-time purchases, no subscriptions.</string>
     <string name="product_all_access">All Access</string>
-    <string name="product_all_access_desc">Every case pack, now and forever, plus no ads.</string>
-    <string name="product_remove_ads">Remove Ads</string>
-    <string name="product_remove_ads_desc">No banners or interstitials. Rewarded hints stay optional.</string>
+    <string name="product_all_access_desc">Every case pack, now and forever — all 125 mysteries unlocked.</string>
     <string name="product_hints">25 Hints</string>
     <string name="product_hints_desc">A stack of leads for the toughest Inspector files.</string>
     <string name="product_pack_desc">25 new cases with a new cast and rooms.</string>

@@ -16,19 +16,10 @@ val secretsProperties = Properties().apply {
 fun secret(key: String, default: String): String =
     secretsProperties.getProperty(key)?.trim()?.takeIf { it.isNotEmpty() } ?: default
 
-val testAdmobAppId = "ca-app-pub-3940256099942544~3347511713"
-val testBannerId = "ca-app-pub-3940256099942544/6300978111"
-val testRewardedId = "ca-app-pub-3940256099942544/5224354917"
-val testInterstitialId = "ca-app-pub-3940256099942544/1033173712"
-
-val revenueCatKey = secret("REVENUECAT_GOOGLE_API_KEY", "")
-val admobAppId = secret("ADMOB_APP_ID", testAdmobAppId)
-val admobBannerId = secret("ADMOB_BANNER_AD_UNIT_ID", testBannerId)
-val admobRewardedId = secret("ADMOB_REWARDED_AD_UNIT_ID", testRewardedId)
-val admobInterstitialId = secret("ADMOB_INTERSTITIAL_AD_UNIT_ID", testInterstitialId)
-// Release builds only show ads once real AdMob IDs are configured (never ship Google test ads).
-val releaseAdsEnabled = secretsProperties.getProperty("ADS_ENABLED")?.trim()?.toBooleanStrictOrNull()
-    ?: (admobAppId != testAdmobAppId)
+val revenueCatKey = secret(
+    "REVENUECAT_GOOGLE_API_KEY",
+    providers.environmentVariable("CLUEFILES_REVENUECAT_API_KEY").orNull ?: "",
+)
 
 // ---- Signing ----
 val signingPropsFile = listOf(
@@ -69,11 +60,6 @@ android {
     buildTypes {
         debug {
             isMinifyEnabled = false
-            manifestPlaceholders["ADMOB_APP_ID"] = testAdmobAppId
-            buildConfigField("String", "ADMOB_BANNER_AD_UNIT_ID", q(testBannerId))
-            buildConfigField("String", "ADMOB_REWARDED_AD_UNIT_ID", q(testRewardedId))
-            buildConfigField("String", "ADMOB_INTERSTITIAL_AD_UNIT_ID", q(testInterstitialId))
-            buildConfigField("boolean", "ADS_ENABLED", "true")
         }
         release {
             isMinifyEnabled = true
@@ -82,11 +68,6 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            manifestPlaceholders["ADMOB_APP_ID"] = admobAppId
-            buildConfigField("String", "ADMOB_BANNER_AD_UNIT_ID", q(admobBannerId))
-            buildConfigField("String", "ADMOB_REWARDED_AD_UNIT_ID", q(admobRewardedId))
-            buildConfigField("String", "ADMOB_INTERSTITIAL_AD_UNIT_ID", q(admobInterstitialId))
-            buildConfigField("boolean", "ADS_ENABLED", releaseAdsEnabled.toString())
             if (hasSigning) signingConfig = signingConfigs.getByName("release")
         }
     }
@@ -136,7 +117,6 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
     implementation("com.revenuecat.purchases:purchases:10.16.1")
-    implementation("com.google.android.gms:play-services-ads:25.4.0")
     implementation("com.google.android.play:review-ktx:2.0.2")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
